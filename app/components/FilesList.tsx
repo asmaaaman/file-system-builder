@@ -19,7 +19,7 @@ export default function FileList() {
   } = useFileSystem();
 
   const items = currentFolder?.children || [];
-
+console.log("Rendering FilesList with items:", items);
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
